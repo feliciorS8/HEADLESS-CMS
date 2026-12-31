@@ -1,0 +1,7 @@
+# Ignore separate projects with their own git repositories
+PRAKTIKUM/MANAJEMENPLAN/
+
+# Ignore accidental root-level dependencies
+PRAKTIKUM/node_modules/
+PRAKTIKUM/package-lock.json
+
